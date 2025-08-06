@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Brian YT Oficial - Tu Fuente de Tecnología</title>
+    <!-- Carga de Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f0f2f5; /* Un gris claro para el fondo */
+        }
+    </style>
+</head>
+<body class="flex flex-col min-h-screen">
+    <!-- Encabezado de la página -->
+    <header class="bg-gradient-to-r from-blue-600 to-purple-600 text-white p-6 shadow-lg">
+        <div class="container mx-auto flex flex-col md:flex-row items-center justify-between">
+            <h1 class="text-4xl font-bold mb-2 md:mb-0 flex items-center">
+                <!-- Icono de tecnología o canal -->
+                <img src="https://placehold.co/50x50/ffffff/000000?text=YT" alt="Logo The Brian YT" class="mr-3 rounded-full">
+                The Brian YT Oficial
+            </h1>
+            <nav>
+                <a href="#inicio" class="text-white hover:text-gray-200 mx-3 text-lg font-medium transition duration-300 ease-in-out">Inicio</a>
+                <a href="#videos" class="text-white hover:text-gray-200 mx-3 text-lg font-medium transition duration-300 ease-in-out">Videos</a>
+                <a href="#contacto" class="text-white hover:text-gray-200 mx-3 text-lg font-medium transition duration-300 ease-in-out">Contacto</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Sección principal de bienvenida -->
+    <main id="inicio" class="flex-grow container mx-auto p-6 mt-8">
+        <section class="bg-white rounded-xl shadow-xl p-8 mb-10 text-center transform hover:scale-105 transition-transform duration-300 ease-in-out">
+            <!-- Imagen de banner para la sección de bienvenida -->
+            <img src="https://placehold.co/1200x400/3b82f6/ffffff?text=Bienvenido+a+The+Brian+YT+Oficial" alt="Banner de Tecnología" class="w-full h-auto rounded-lg mb-6 shadow-md">
+            <h2 class="text-5xl font-extrabold text-gray-900 mb-4">¡Bienvenido a tu fuente de tecnología!</h2>
+            <p class="text-lg text-gray-700 leading-relaxed max-w-3xl mx-auto">
+                En **The Brian YT Oficial**, exploramos lo último en **tecnología**, con un enfoque especial en **celulares**, gadgets innovadores, y todo lo que necesitas saber para estar al día en el mundo digital. ¡Prepárate para análisis detallados, tutoriales útiles y las noticias más frescas!
+            </p>
+            <a href="https://www.youtube.com/@TheBrianYTOfficial" target="_blank" rel="noopener noreferrer"
+               class="mt-8 inline-block bg-red-600 hover:bg-red-700 text-white font-bold py-3 px-8 rounded-full shadow-lg transition duration-300 ease-in-out transform hover:-translate-y-1">
+                Visita mi Canal de YouTube
+            </a>
+        </section>
+
+        <!-- Sección de Videos Destacados (Ejemplos) -->
+        <section id="videos" class="mb-10">
+            <h2 class="text-4xl font-bold text-gray-900 text-center mb-8">Videos Destacados</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Video 1 Placeholder -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden transform hover:shadow-2xl transition-shadow duration-300 ease-in-out">
+                    <div class="relative w-full" style="padding-top: 56.25%;">
+                        <!-- Reemplaza 'VIDEO_ID_1' con el ID real de tu video de YouTube -->
+                        <iframe class="absolute top-0 left-0 w-full h-full" src="https://www.youtube.com/embed/VIDEO_ID_1" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-gray-900 mb-2">Análisis Completo del Último Smartphone</h3>
+                        <p class="text-gray-700 text-sm">Descubre todas las características, pros y contras de los celulares más recientes.</p>
+                    </div>
+                </div>
+
+                <!-- Video 2 Placeholder -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden transform hover:shadow-2xl transition-shadow duration-300 ease-in-out">
+                    <div class="relative w-full" style="padding-top: 56.25%;">
+                        <!-- Reemplaza 'VIDEO_ID_2' con el ID real de tu video de YouTube -->
+                        <iframe class="absolute top-0 left-0 w-full h-full" src="https://www.youtube.com/embed/VIDEO_ID_2" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-gray-900 mb-2">Tutorial: Optimiza la Batería de tu Android</h3>
+                        <p class="text-gray-700 text-sm">Consejos prácticos para que la batería de tu teléfono dure mucho más.</p>
+                    </div>
+                </div>
+
+                <!-- Video 3 Placeholder -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden transform hover:shadow-2xl transition-shadow duration-300 ease-in-out">
+                    <div class="relative w-full" style="padding-top: 56.25%;">
+                        <!-- Reemplaza 'VIDEO_ID_3' con el ID real de tu video de YouTube -->
+                        <iframe class="absolute top-0 left-0 w-full h-full" src="https://www.youtube.com/embed/VIDEO_ID_3" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-gray-900 mb-2">Novedades Tecnológicas de la Semana</h3>
+                        <p class="text-gray-700 text-sm">Un resumen de las noticias más importantes del mundo de la tecnología.</p>
+                    </div>
+                </div>
+            </div>
+            <p class="text-center mt-8 text-lg text-gray-700">
+                ¡Encuentra más videos increíbles en mi canal de YouTube!
+            </p>
+        </section>
+
+        <!-- Sección de Contacto -->
+        <section id="contacto" class="bg-white rounded-xl shadow-xl p-8 text-center transform hover:scale-105 transition-transform duration-300 ease-in-out">
+            <h2 class="text-4xl font-bold text-gray-900 mb-4">¡Conéctate conmigo!</h2>
+            <p class="text-lg text-gray-700 mb-6">
+                Si tienes preguntas, sugerencias o simplemente quieres saludar, ¡no dudes en contactarme!
+            </p>
+            <div class="flex justify-center space-x-6">
+                <!-- Enlace a YouTube -->
+                <a href="https://www.youtube.com/@TheBrianYTOfficial" target="_blank" rel="noopener noreferrer"
+                   class="text-red-600 hover:text-red-800 transition-colors duration-300">
+                    <svg class="w-10 h-10" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M19.615 3.184c-3.604-.246-11.631-.245-15.23 0-3.497.24-4.33 2.175-4.385 5.549 0 3.376.832 5.309 4.385 5.549 3.601.246 11.628.245 15.23 0 3.497-.24 4.33-2.175 4.385-5.549 0-3.376-.832-5.309-4.385-5.549zm-11.538 7.315v-3.64l4.576 1.82-4.576 1.82z"/>
+                    </svg>
+                    <span class="block text-sm mt-1">YouTube</span>
+                </a>
+                <!-- Puedes añadir más iconos de redes sociales aquí (Twitter, Instagram, etc.) -->
+                <!-- Ejemplo de Twitter (reemplaza con tu URL) -->
+                <!--
+                <a href="https://twitter.com/tu_usuario" target="_blank" rel="noopener noreferrer"
+                   class="text-blue-400 hover:text-blue-600 transition-colors duration-300">
+                    <svg class="w-10 h-10" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M22.46 6c-.77.34-1.6.56-2.46.66.89-.53 1.57-1.37 1.89-2.37-.83.49-1.75.85-2.72 1.05-.78-.83-1.88-1.35-3.1-1.35-2.35 0-4.26 1.9-4.26 4.25 0 .33.04.65.11.96-3.54-.18-6.68-1.87-8.78-4.42-.37.64-.58 1.38-.58 2.17 0 1.47.75 2.76 1.89 3.52-.7-.02-1.36-.21-1.93-.53v.05c0 2.06 1.46 3.78 3.4 4.17-.36.1-.74.15-1.13.15-.28 0-.55-.03-.81-.08.54 1.68 2.1 2.91 3.96 2.95-1.45 1.13-3.27 1.81-5.26 1.81-.34 0-.67-.02-.99-.06 1.87 1.2 4.09 1.9 6.47 1.9 7.76 0 12-6.43 12-12.04 0-.18-.01-.36-.01-.54.82-.59 1.53-1.32 2.1-2.16z"/>
+                    </svg>
+                    <span class="block text-sm mt-1">Twitter</span>
+                </a>
+                -->
+            </div>
+        </section>
+    </main>
+
+    <!-- Pie de página -->
+    <footer class="bg-gray-800 text-white p-4 mt-10 text-center rounded-t-xl">
+        <p>&copy; 2025 The Brian YT Oficial. Todos los derechos reservados.</p>
+        <p class="text-sm mt-1">Hecho con pasión por la tecnología.</p>
+    </footer>
+</body>
+</html>
